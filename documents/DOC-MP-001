@@ -1,0 +1,53 @@
+Information Security Policy Handbook
+Purpose & Scope
+
+The Information Security Policy defines the guidelines, responsibilities, and controls required to protect organizational data, infrastructure, and business systems. This policy applies to all permanent employees, contractors, vendors, interns, partner organizations, and temporary staff who access company resources.
+
+The primary objective of the Information Security Policy is to ensure confidentiality, integrity, and availability of enterprise data. This includes intellectual property, customer information, financial records, operational reports, and employee data. The policy also seeks to reduce security incidents, prevent unauthorized access, and ensure compliance with regulatory frameworks and audit standards.
+
+This document applies to on-premise infrastructure, cloud environments, corporate networks, user devices, mobile applications, API services, external partner integrations, and disaster recovery environments.
+
+Roles & Responsibilities
+
+The Chief Information Security Officer (CISO) is accountable for defining and reviewing information security strategy, policies, and implementation guidelines. The IT Security Team is responsible for vulnerability assessment, threat monitoring, identity management, and incident response execution.
+
+Department Heads must ensure employees comply with the security policy within their teams. Employees are responsible for protecting their credentials, reporting suspicious activity, and following access control procedures.
+
+Vendors and third-party partners must sign security compliance agreements and adhere to contractual data protection clauses.
+
+Non-compliance may result in disciplinary action, termination of access, or legal consequences in accordance with HR and legal policies.
+
+
+
+
+Access Control & Authentication
+
+System access must follow role-based access principles. Access is granted only on business justification and must be reviewed every 90 days. Shared user accounts are strictly prohibited unless formally approved for operational systems.
+
+All privileged accounts must use multi-factor authentication. Passwords must contain a minimum of 12 characters with uppercase, lowercase, numeric, and special symbols. Password reuse is not permitted for at least five rotations.
+
+Employees must lock their devices when unattended and must not store credentials in plain text, email, or personal storage services.
+
+Access must be revoked within 24 hours when an employee resigns, transfers departments, or contract engagement ends.
+
+
+
+
+Data Handling & Classification
+
+Data is classified into four categories: Public, Internal, Confidential, and Restricted. Handling guidelines must be applied according to the classification level.
+
+Confidential and Restricted data must not be shared over personal email, public cloud storage, or consumer messaging platforms. Sensitive files must be encrypted during storage and transmission.
+
+External sharing of confidential data requires formal approval and must be tracked for audit purposes.
+
+Printed copies of sensitive information must be securely disposed through authorized shredding mechanisms.
+
+
+Incident Response & Reporting
+
+All security incidents — including phishing, malware alerts, unauthorized access, or data leaks — must be reported to the Security Operations Center within 15 minutes of detection.
+
+The incident response team is responsible for containment, root-cause analysis, forensic logging, evidence preservation, and recovery procedures. A post-incident report must be published within five working days.
+
+Lessons learned from incidents must be incorporated into future risk mitigation activities.
